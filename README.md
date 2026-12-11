@@ -1,5 +1,7 @@
 # Grace Bakery — static demo
 
+I developed the frontend for **Grace Bakery** as an AIT course project and used an AI assistant to prepare this demo.
+
 Bilingual (DE/RU) e-commerce SPA for a made-to-order bakery: catalogue with filters, product configuration (size, filling, add-ons), guest cart that can be merged into the account cart on sign-in, checkout with delivery date, and an admin area (catalogue entities, orders, closed dates).
 
 This was a **course project at AIT** (React frontend; the Java/Spring Boot API it talks to is not part of this repository). This repository contains the frontend plus a **demo mode**: with `REACT_APP_DEMO=true` the REST API is replaced by an in-memory mock (`src/demo/`). All products, orders, names and phone numbers in the demo are **fictional**, and changes are not saved. A yellow strip lets you switch between Guest, Customer and Admin.
